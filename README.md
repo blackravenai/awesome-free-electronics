@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1197-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1207-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (497)
+- [🆕 Latest Additions](#latest-additions) (507)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1302,6 +1302,16 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [OpenMVIS](https://github.com/openmvis/openmvis) | Python toolbox for camera and camera-IMU calibration across multi-camera, multi-IMU rigs. | `sensors` `open-source` `tool` `added 2026-12-12` |
 | [b-parasite](https://github.com/rbaron/b-parasite) | Open hardware BLE soil moisture and climate sensor with firmware and calibration samples. | `sensors` `open-source` `pbl-project` `added 2026-12-12` |
 | [libiio](https://github.com/analogdevicesinc/libiio) | Cross-platform library for Linux IIO devices (ADCs, IMUs, RF transceivers) locally or over USB and network. | `sensors` `open-source` `tool` `added 2026-12-12` |
+| [JKU Design of Complex Integrated Circuits](https://iic-jku.github.io/design-complex-ic/dcic.html) | Open JKU course material on complex digital/mixed-signal IC design, ESD, latch-up and simulator internals, with sources on GitHub. | `digital` `vlsi` `course` `open-source` `added 2026-12-13` |
+| [Black Wire Pinouts](https://github.com/valleytechsolutions/black-wire-pinouts) | Open library of 3,600+ pinout diagrams and GPIO maps for ESP32, Arduino, Raspberry Pi, RP2040, Teensy, displays and sensors. | `embedded` `iot` `tool` `open-source` `added 2026-12-13` |
+| [VLabs IIIT Sonepat](https://github.com/OSS-Initiatives-IIIT-Sonepat/vlabs-iiit-sonepat) | MIT-licensed browser-based interactive 3D virtual ECE labs with breadboard wiring, theory and procedure for each experiment. | `basics` `simulator` `open-source` `pbl-project` `added 2026-12-13` |
+| [EasyEDA-3D-Parts](https://github.com/ElectroIoT/EasyEDA-3D-Parts) | CC BY 4.0 3D models, footprints and symbols for EasyEDA Pro and KiCad for parts missing from the big libraries. | `pcb` `3d-models` `open-source` `added 2026-12-13` |
+| [projectsim Sim-Ready Assets](https://huggingface.co/datasets/projectsim/simready-assets) | Free collection of 200+ simulation-ready 3D assets, 140 articulated, for robot training and evaluation. | `robotics` `3d-models` `open-source` `added 2026-12-13` |
+| [LogicGates.org](https://logicgates.org/) | Apache-2.0 browser logic simulator with truth table, K-map and boolean calculators and a 35-lesson interactive digital logic course. | `digital` `tool` `simulator` `calculator` `course` `open-source` `added 2026-12-13` |
+| [Vinish Free PCB and Chip 3D Models](https://vinish.dev/free-3d-models/circuit-boards-and-chips) | Twelve CC BY 4.0 circuit board, chip, breadboard and component models in GLB, OBJ and STL with no login. | `pcb` `3d-models` `added 2026-12-13` |
+| [ETH Zurich Robot Learning Course 2026](https://github.com/mees-robot-learning-course/ethz-course-2026) | 12-week ETH course from control basics to VLAs with recorded YouTube lectures and a full syllabus on GitHub. | `robotics` `course` `youtube` `open-source` `added 2026-12-13` |
+| [Get Into Robotics](https://getintorobotics.com/) | Free curated library of robotics and ROS courses, books, YouTube channels and playlists. | `robotics` `community` `course` `youtube` `added 2026-12-13` |
+| [Ground Embedded](https://groundembedded.com/) | Korean embedded-engineering YouTube channel with a free roadmap, ebooks and browser 3D labs for circuits, PWM and automotive CAN. | `embedded` `youtube` `course` `free (proprietary)` `added 2026-12-13` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1316,4 +1326,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-12.</sub>
+<sub>Last generated 2026-12-13.</sub>
