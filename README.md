@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1207-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1220-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (507)
+- [🆕 Latest Additions](#latest-additions) (520)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1312,6 +1312,19 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [ETH Zurich Robot Learning Course 2026](https://github.com/mees-robot-learning-course/ethz-course-2026) | 12-week ETH course from control basics to VLAs with recorded YouTube lectures and a full syllabus on GitHub. | `robotics` `course` `youtube` `open-source` `added 2026-12-13` |
 | [Get Into Robotics](https://getintorobotics.com/) | Free curated library of robotics and ROS courses, books, YouTube channels and playlists. | `robotics` `community` `course` `youtube` `added 2026-12-13` |
 | [Ground Embedded](https://groundembedded.com/) | Korean embedded-engineering YouTube channel with a free roadmap, ebooks and browser 3D labs for circuits, PWM and automotive CAN. | `embedded` `youtube` `course` `free (proprietary)` `added 2026-12-13` |
+| [MiniSpice](https://github.com/DavidWang1231/minispice) | Zero-dependency browser circuit simulator with a hand-written MNA engine (DC, transient, AC/Bode), commented like a tutorial and verified against hand calculations. | `basics` `analog` `simulator` `open-source` `ai-built-tool` `added 2026-12-14` |
+| [NGSpice Realistic Circuit Simulator](https://github.com/AnisurRahmanJU/NGSpice-Realistic-Circuit) | MIT browser schematic-to-NGSpice studio that toggles between IEEE symbols and realistic part bodies, with 100+ ready examples (555, op-amps, filters). | `basics` `analog` `simulator` `open-source` `added 2026-12-14` |
+| [Circuit Analysis Lab](https://github.com/LaelaZorana/circuit-analysis-lab) | Worked circuit problems solved by hand and in ngspice/PySpice, with pytest checks that force the simulation to match the derivation. | `analog` `course` `pbl-project` `open-source` `added 2026-12-14` |
+| [Open-Source Analog Circuit Sizing Benchmark](https://github.com/jialinlu/opensource-analog-circuits) | 31 analog circuits with an ngspice evaluation framework (sky130, ASAP7) and an online leaderboard dashboard for sizing algorithms. | `analog` `tool` `open-source` `added 2026-12-14` |
+| [CircuitVerse 3D Electronics Lab](https://github.com/muhammadumairmustafa/circuitverse) | MIT 3D/2D electronics playground with a Rust/WASM MNA solver, scope traces, guided builds and engineering challenges. | `basics` `analog` `simulator` `ai-built-tool` `open-source` `added 2026-12-14` |
+| [Electronics and Instrumentation for Non-Electrical Engineers](https://books.open.tudelft.nl/home/catalog/book/278) | Free TU Delft open book covering passives, diodes, transistors, op-amps and instrumentation with exercises. | `basics` `analog` `book` `added 2026-12-14` |
+| [Input Filter Tuner](https://github.com/Natchpai/input-filter-tuner) | MIT browser tool for tuning DC-DC converter input filters, buildable as a single offline HTML file. | `analog` `power` `tool` `open-source` `added 2026-12-14` |
+| [PyAMS](https://pyams.sourceforge.io/) | MIT Python analog and mixed-signal simulator with schematic capture, waveform viewer and 90+ models written as plain Python classes. | `analog` `simulator` `open-source` `added 2026-12-14` |
+| [LedPreResistor](https://elospeed.github.io/LedPreResistor) | MIT LED series-resistor calculator that shows the next standard value, colour bands and every calculation step, in the browser or desktop. | `basics` `calculator` `open-source` `added 2026-12-14` |
+| [OpenLibs Schematic Editor](https://openlibs.dev/en/blog/schematic-editor-1-0-0/) | MIT browser schematic editor with ngspice (OP, transient, AC, DC sweep), probes, animated current and KiCad export. | `basics` `analog` `simulator` `open-source` `added 2026-12-14` |
+| [PinBench](https://github.com/PinBench/pinbench) | Apache-2.0 Arduino circuit playground: wire a breadboard, write the sketch and watch current flow, in browser or desktop. | `basics` `embedded` `simulator` `open-source` `added 2026-12-14` |
+| [Filter Synthesizer](https://github.com/vvmanin/FilterSynthesizer) | GPL-3.0 active-filter synthesis app (Sallen-Key, MFB, Bessel, custom H(s)) with BOM and LTspice export. | `analog` `tool` `open-source` `added 2026-12-14` |
+| [TPS54360B Buck Calculator](https://github.com/nightswimmer/TPS54360B-Calculator) | MIT single-file web app that computes the full external component set for the TI TPS54360B buck converter from datasheet equations. | `analog` `power` `calculator` `open-source` `added 2026-12-14` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1326,4 +1339,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-13.</sub>
+<sub>Last generated 2026-12-14.</sub>
