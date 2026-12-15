@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1220-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1232-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (520)
+- [🆕 Latest Additions](#latest-additions) (532)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1325,6 +1325,18 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [PinBench](https://github.com/PinBench/pinbench) | Apache-2.0 Arduino circuit playground: wire a breadboard, write the sketch and watch current flow, in browser or desktop. | `basics` `embedded` `simulator` `open-source` `added 2026-12-14` |
 | [Filter Synthesizer](https://github.com/vvmanin/FilterSynthesizer) | GPL-3.0 active-filter synthesis app (Sallen-Key, MFB, Bessel, custom H(s)) with BOM and LTspice export. | `analog` `tool` `open-source` `added 2026-12-14` |
 | [TPS54360B Buck Calculator](https://github.com/nightswimmer/TPS54360B-Calculator) | MIT single-file web app that computes the full external component set for the TI TPS54360B buck converter from datasheet equations. | `analog` `power` `calculator` `open-source` `added 2026-12-14` |
+| [HDLBoard](https://github.com/rlangoy/HDLBoard) | GPL-2.0 virtual FPGA board where you write VHDL or Verilog and watch switches, buttons and LEDs respond, online or as a desktop app. | `digital` `fpga` `simulator` `open-source` `added 2026-12-15` |
+| [softfpga](https://github.com/senolgulgonul/softfpga) | MIT single-file browser iCE40/Gowin FPGA emulator that runs Yosys in WebAssembly and simulates your Verilog on a virtual board. | `digital` `fpga` `simulator` `open-source` `added 2026-12-15` |
+| [LogicDrawer](https://logicdrawer.app/) | Apache-2.0 browser digital logic editor with truth-table and K-map generation, Verilog import and hand-drawn-circuit recognition. | `digital` `simulator` `open-source` `added 2026-12-15` |
+| [Xezim](https://github.com/aionhw/xezim) | Apache-2.0 event-driven SystemVerilog simulator written in Rust (IEEE 1800-2023) that runs real UVM testbenches. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
+| [clockcross](https://github.com/rodricksz4h5/clockcross) | Apache-2.0 command-line clock-domain and reset-domain crossing checker for Verilog and SystemVerilog, a free alternative to commercial CDC sign-off tools. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
+| [rtl_buddy](https://github.com/rtl-buddy/rtl_buddy) | BSD-3 Python CLI that drives Verilator, formal, synthesis and place-and-route flows from YAML for repeatable RTL regressions. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
+| [Jacquard](https://github.com/gpu-eda/Jacquard) | Apache-2.0 GPU-accelerated RTL and gate-level logic simulator for Metal, CUDA and AMD HIP, built on NVIDIA's GEM research. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
+| [GEM (NVIDIA Research)](https://github.com/NVlabs/GEM) | Apache-2.0 research RTL logic simulator that maps gate-level netlists onto GPUs for large simulation speedups. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
+| [uhdm2rtlil](https://github.com/chipsalliance/uhdm2rtlil) | CHIPS Alliance Yosys frontend for SystemVerilog 2023 and VHDL 2019 synthesis, with an RTL design checker. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
+| [sv-tests](https://github.com/chipsalliance/sv-tests) | ISC-licensed SystemVerilog compliance test suite and dashboard comparing open-source and commercial tool support. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
+| [VeriTrace](https://github.com/C0SM1N23/VeriTrace) | MIT RTL verification hub that traces why a signal has its value by correlating a SystemVerilog dependency graph with a simulation trace. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
+| [IHP SG13G2 AMS Chip Tutorial (JKU)](https://iic-jku.github.io/ihp-sg13g2-ams-chip-template/) | Step-by-step tutorial for open-source analog/mixed-signal chip design on the IHP 130nm open PDK using Icarus, cocotb, Yosys, OpenROAD and LibreLane. | `vlsi` `analog` `course` `open-source` `added 2026-12-15` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1339,4 +1351,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-14.</sub>
+<sub>Last generated 2026-12-15.</sub>
