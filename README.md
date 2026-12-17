@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1243-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1257-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (543)
+- [🆕 Latest Additions](#latest-additions) (557)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1348,6 +1348,20 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [eCAD-Hardware-Products (open board catalogue)](https://github.com/embeddedos-org/eCAD-Hardware-Products) | Catalogue of 336 development-board records with 4,000+ openly licensed CAD files mirrored and license-checked. | `pcb` `open hardware` `community` `open-source` `added 2026-12-16` |
 | [CERN KiCad Libraries Web Viewer](https://circuitrodev.github.io/cern-kicad-libs/) | Searchable SVG preview site for CERN's open CERN-OHL-P KiCad symbols and footprints, so you can browse before installing. | `pcb` `tool` `open-source` `added 2026-12-16` |
 | [LibrePCB 2.0.0 Release Notes](https://librepcb.org/blog/2026-01-28_release_2.0.0/) | Announcement of LibrePCB 2.0 with its completely new UI after ten months of work. | `pcb` `blog` `open-source` `added 2026-12-16` |
+| [RTOS Synchronization Primitives (theory course)](https://madhawapolkotuwa.github.io/RTOS_Synchronization_primitives_with_zephyr/) | Free 12-lesson browser course on semaphores, mutexes, deadlock and priority inversion with step-through animations; works offline. | `embedded` `course` `open-source` `added 2026-12-17` |
+| [RTOS Sync Primitives: 8 Zephyr tutorials](https://github.com/madhawapolkotuwa/RTOS_Synchronization_primitives_with_zephyr) | Eight Zephyr tutorials for the STM32F769I-DISCO that break semaphores, mutexes, queues and priorities on purpose via Kconfig switches. | `embedded` `pbl-project` `open-source` `added 2026-12-17` |
+| [BreadPilot](https://github.com/Prestical/BreadPilot) | Apache-2.0 desktop 3D breadboard lab for Pico 2 W and Arduino Uno with lessons, a hand-wiring playground and a local-AI circuit builder. | `embedded` `ai-built-tool` `simulator` `open-source` `added 2026-12-17` |
+| [esp-labs-web](https://github.com/agharsallah/esp-labs-web) | Browser-based ESP32-S3 course with one sheet per lab: pinout, wiring, flash command and a line-by-line firmware reader. | `embedded` `course` `ai-built-tool` `open-source` `added 2026-12-17` |
+| [ESP-IDF Course by EffessDev](https://effessdev.github.io/esp-idf) | Free, ad-free project-based course on ESP32 with native ESP-IDF, starting with an LED and a breadboard. | `embedded` `course` `blog` `added 2026-12-17` |
+| [HomeDing Library](https://homeding.github.io/) | Arduino library for standalone ESP IoT devices with built-in web UI, low-code JSON config and no cloud needed. | `iot` `open-source` `tool` `added 2026-12-17` |
+| [embedded-systems-lab (MicroPython + Wokwi CI)](https://github.com/PresidenteOG/embedded-systems-lab) | ESP32 MicroPython sensor, actuator and MQTT exercises, each simulated in Wokwi and verified automatically in GitHub Actions. | `embedded` `iot` `pbl-project` `open-source` `added 2026-12-17` |
+| [SiliconWit RTOS Programming](https://github.com/SiliconWit/rtos-programming) | Eight-lesson FreeRTOS course covering scheduling, queues, mutexes and memory, ending with an intro to Zephyr. | `embedded` `course` `open-source` `added 2026-12-17` |
+| [Embedded Rust on Espressif (Ferrous Systems)](https://esp-rs.github.io/std-training) | Ferrous Systems' intro and advanced Rust workshops for ESP32: sensors, Wi-Fi, interrupts and writing your own drivers. | `embedded` `course` `open-source` `added 2026-12-17` |
+| [Rust Embedded MB2 Discovery Book](https://docs.rust-embedded.org/discovery-mb2) | Free introduction to microcontrollers using Rust on the micro:bit v2. | `embedded` `book` `open-source` `added 2026-12-17` |
+| [The Embedded Rust Book](https://doc.rust-lang.org/stable/embedded-book/) | Official free guide to bare-metal Rust on microcontrollers, from toolchain setup to concurrency. | `embedded` `book` `open-source` `added 2026-12-17` |
+| [Embedded Systems Knowledge Base (Andrii Sonsiadlo)](https://andriisonsiadlo.github.io/knowledge-base/docs/embedded/) | Free notes covering bare-metal startup code, vector tables, register-level programming and RTOS concepts. | `embedded` `blog` `added 2026-12-17` |
+| [RP2350 ARM Assembler Tutorial](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial) | Chapter-by-chapter free ARM assembly course for the Raspberry Pi RP2350, actively updated. | `embedded` `course` `open-source` `added 2026-12-17` |
+| [STM32 Bare-Metal Learning Labs](https://osrtos.com/projects/stm32-bare-metal-learning-labs/) | Twelve register-level C++ labs for the STM32F411 covering interrupts, DMA, USART, I2C and SPI drivers using FSMs. | `embedded` `pbl-project` `open-source` `added 2026-12-17` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1362,4 +1376,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-16.</sub>
+<sub>Last generated 2026-12-17.</sub>
