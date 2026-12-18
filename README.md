@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1257-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1273-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (557)
+- [🆕 Latest Additions](#latest-additions) (573)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1362,6 +1362,22 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Embedded Systems Knowledge Base (Andrii Sonsiadlo)](https://andriisonsiadlo.github.io/knowledge-base/docs/embedded/) | Free notes covering bare-metal startup code, vector tables, register-level programming and RTOS concepts. | `embedded` `blog` `added 2026-12-17` |
 | [RP2350 ARM Assembler Tutorial](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial) | Chapter-by-chapter free ARM assembly course for the Raspberry Pi RP2350, actively updated. | `embedded` `course` `open-source` `added 2026-12-17` |
 | [STM32 Bare-Metal Learning Labs](https://osrtos.com/projects/stm32-bare-metal-learning-labs/) | Twelve register-level C++ labs for the STM32F411 covering interrupts, DMA, USART, I2C and SPI drivers using FSMs. | `embedded` `pbl-project` `open-source` `added 2026-12-17` |
+| [reBot Playground (MuJoCo WASM robotics sim)](https://github.com/Seeed-Solution/rebot-playground) | Browser-only MuJoCo and ONNX playground with 8 levels from pick-and-place to bimanual manipulation, exporting scripts for real arms. | `robotics` `simulator` `open-source` `added 2026-12-18` |
+| [RoboAtlas](https://github.com/Naufaldo/RoboAtlas) | Open-source interactive algorithm lab teaching robotics maths from kinematics to planning with hands-on visualisations. | `robotics` `pbl-project` `open-source` `added 2026-12-18` |
+| [Rotorift FPV Drone Simulator](https://github.com/szabolevi98/rotorift) | Browser FPV quad simulator with Three.js and Rapier physics that works with USB radios, freestyle and racing. | `drones` `simulator` `open-source` `added 2026-12-18` |
+| [gridtwin](https://github.com/adiyy2001/gridtwin) | Browser digital twin of a transmission network where opening a breaker triggers AC power flow redistribution and cascading outages. | `power` `simulator` `open-source` `added 2026-12-18` |
+| [VoltGuard-BMS](https://github.com/frygas23/VoltGuard-BMS) | Python battery management system simulator with NMC/LFP cells, balancing, Kalman SoC estimation and fault detection. | `power` `tool` `open-source` `added 2026-12-18` |
+| [awesome-FOC-motor-control](https://github.com/liujycode/awesome-FOC-motor-control) | Path-based curated FOC/PMSM/BLDC learning list with open-source firmware, debugging methods and production code templates. | `power` `robotics` `course` `open-source` `added 2026-12-18` |
+| [esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) | ESPHome component to monitor and control JK battery management systems over UART or BLE, popular in DIY solar storage. | `power` `solar` `iot` `open-source` `added 2026-12-18` |
+| [ems open-source energy manager](https://hupe1980.github.io/ems/) | Local-first home energy manager that schedules battery, EV and hot water with guard rules and in-browser simulators. | `solar` `power` `tool` `open-source` `added 2026-12-18` |
+| [autonomousim](https://github.com/robertscholz22/autonomousim) | Rust-physics 3D simulator for drones and ground vehicles with a batched Gymnasium API and Bevy viewer. | `drones` `robotics` `simulator` `open-source` `added 2026-12-18` |
+| [Microduck](https://github.com/pollen-robotics/microduck) | Apache-2.0 open-source small bipedal robot with SDK, browser simulator and RL training environments. | `robotics` `open-source` `pbl-project` `added 2026-12-18` |
+| [Cogless FOC ESC](https://hackaday.io/project/206422-cogless-a-field-oriented-esc-from-a-single-chip) | Fully open-source single-chip field-oriented BLDC ESC built on the WCH CH32M007 with a 4-layer board. | `power` `robotics` `open-source` `pcb` `added 2026-12-18` |
+| [FTC Physics Simulator](https://springphy-ai.github.io/ftc-sim/) | Open-source FIRST Tech Challenge simulator that models REV hub control loops, call timing and battery sag. | `robotics` `simulator` `open-source` `added 2026-12-18` |
+| [myCobot 280 Lab](https://ferrolho.github.io/mycobot-280-lab/) | Open documentation and browser control page for the myCobot 280 arm with firmware and kinematics notes. | `robotics` `pbl-project` `open-source` `added 2026-12-18` |
+| [solar-uav-sim](https://github.com/sajidkabir/solar-uav-sim) | MIT-licensed Python simulator of a solar quadcopter's 24-hour energy balance with a charge-parity solver. | `solar` `drones` `simulator` `open-source` `added 2026-12-18` |
+| [OpenKeito](https://github.com/yutanakamurajp/OpenKeito) | Free EMT (electromagnetic transient) power-system simulator with Apache-2.0/MIT licence, usable by people and AI agents. | `power` `simulator` `open-source` `added 2026-12-18` |
+| [DycTh 3D](https://github.com/ChristopherDond/DycTh) | MIT browser 3D simulator emulating real Arduino, Pico and ESP32 firmware in Web Workers with MQTT support. | `embedded` `iot` `simulator` `open-source` `added 2026-12-18` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1376,4 +1392,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-17.</sub>
+<sub>Last generated 2026-12-18.</sub>
