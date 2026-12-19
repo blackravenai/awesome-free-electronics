@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1273-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1282-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (573)
+- [🆕 Latest Additions](#latest-additions) (582)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1378,6 +1378,15 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [solar-uav-sim](https://github.com/sajidkabir/solar-uav-sim) | MIT-licensed Python simulator of a solar quadcopter's 24-hour energy balance with a charge-parity solver. | `solar` `drones` `simulator` `open-source` `added 2026-12-18` |
 | [OpenKeito](https://github.com/yutanakamurajp/OpenKeito) | Free EMT (electromagnetic transient) power-system simulator with Apache-2.0/MIT licence, usable by people and AI agents. | `power` `simulator` `open-source` `added 2026-12-18` |
 | [DycTh 3D](https://github.com/ChristopherDond/DycTh) | MIT browser 3D simulator emulating real Arduino, Pico and ESP32 firmware in Web Workers with MQTT support. | `embedded` `iot` `simulator` `open-source` `added 2026-12-18` |
+| [Helical & QFH Antenna Calculator](https://github.com/hermes98761234/helical-qfh-calculator) | MIT browser calculator for Kraus helical and quadrifilar helix antennas with 3D preview and printable build templates. | `rf` `antenna` `calculator` `open-source` `added 2026-12-19` |
+| [WebAntenna](https://vkopitsa.github.io/webantenna/) | MIT in-browser antenna designer and simulator (MoM plus WebGPU FDTD) exporting NEC-2, openEMS, Gerber and FreeCAD. | `rf` `antenna` `simulator` `open-source` `added 2026-12-19` |
+| [Open2Nec](https://hamanalyst.org/en/open2nec-nec-2-antenna-simulation) | Open-source cross-platform web interface for NEC-2 antenna simulation with 3D view, SWR and Smith chart. | `rf` `antenna` `simulator` `open-source` `added 2026-12-19` |
+| [Tiny-RF-Simulator](https://github.com/striderZA/Tiny-RF-Simulator) | Apache-2.0 modular RF signal-chain simulator with live spectrum probing, Touchstone import and PFB channelizer. | `rf` `simulator` `open-source` `added 2026-12-19` |
+| [Radar Desk Buddy](https://github.com/Kymopsis/radar-desk-buddy) | MIT ESP32-S3 desk pet that tracks people with a 60 GHz mmWave radar, no camera or cloud. | `sensors` `iot` `pbl-project` `open-source` `added 2026-12-19` |
+| [AntennaFox](https://github.com/AltinumTechnologies/antennafox) | GPL-3.0 guided S11 antenna testing GUI with Smith chart and PDF reports for LibreVNA. | `rf` `antenna` `tool` `open-source` `added 2026-12-19` |
+| [Zynq SDR Course](https://github.com/Lay007/zynq-sdr-course) | MIT bilingual SDR course from DSP modelling and fixed-point design through HDL to Zynq/AD9363 RF measurements. | `sdr` `dsp` `fpga` `course` `open-source` `added 2026-12-19` |
+| [espsdr-web](https://lc-linkous.github.io/espsdr-web/) | GPL-3.0 browser SDR for ESP-SDR boards: 2.4/5 GHz spectrum, waterfall and BLE/Zigbee/Wi-Fi decoding over Web Serial. | `sdr` `rf` `tool` `open-source` `added 2026-12-19` |
+| [IQEngine](https://iqengine.org/about) | MIT web toolkit for browsing, annotating and processing shared SigMF RF recordings with Python/GNU Radio plugins. | `sdr` `dsp` `tool` `open-source` `added 2026-12-19` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1392,4 +1401,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-18.</sub>
+<sub>Last generated 2026-12-19.</sub>
