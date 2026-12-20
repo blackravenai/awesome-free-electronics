@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1282-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1289-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (582)
+- [🆕 Latest Additions](#latest-additions) (589)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1387,6 +1387,13 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Zynq SDR Course](https://github.com/Lay007/zynq-sdr-course) | MIT bilingual SDR course from DSP modelling and fixed-point design through HDL to Zynq/AD9363 RF measurements. | `sdr` `dsp` `fpga` `course` `open-source` `added 2026-12-19` |
 | [espsdr-web](https://lc-linkous.github.io/espsdr-web/) | GPL-3.0 browser SDR for ESP-SDR boards: 2.4/5 GHz spectrum, waterfall and BLE/Zigbee/Wi-Fi decoding over Web Serial. | `sdr` `rf` `tool` `open-source` `added 2026-12-19` |
 | [IQEngine](https://iqengine.org/about) | MIT web toolkit for browsing, annotating and processing shared SigMF RF recordings with Python/GNU Radio plugins. | `sdr` `dsp` `tool` `open-source` `added 2026-12-19` |
+| [BetterSPICE](https://github.com/arwidcool/BetterSPICE) | Free open-source live circuit simulator with ngspice-matching analyses, MCU code co-simulation, KiCad/LTspice import and a browser version. | `basics` `analog` `simulator` `open-source` `added 2026-12-20` |
+| [Chip Hippo](https://github.com/jfigge/chiphippo) | Free open-source 74xx/CD4000 breadboard simulator for desktop and browser, able to run Z80 hello-world builds. | `digital` `simulator` `open-source` `added 2026-12-20` |
+| [Bredbord](https://github.com/qs-1/bredbord) | MIT-licensed 3D browser breadboard simulator with chips from Ben Eater's 8-bit and 6502 builds. | `digital` `simulator` `pbl-project` `ai-built-tool` `open-source` `added 2026-12-20` |
+| [designElectronics](https://github.com/rORrEtboLt/designElectronics) | MIT open-source breadboard-to-schematic-to-PCB designer with live simulation and Gerber export, running in browser and on phones. | `pcb` `basics` `tool` `simulator` `open-source` `added 2026-12-20` |
+| [Litz](https://github.com/Litz-Sim/litz) | Apache-2.0 Rust/WASM simulator co-running firmware with an MNA analog solver and waveform assertions for CI. | `embedded` `analog` `simulator` `open-source` `added 2026-12-20` |
+| [Tartelette](https://pferreir.github.io/tartelette/) | GPL-3.0 browser RP2040 emulator with breakout-board simulation for developing and testing firmware. | `embedded` `simulator` `open-source` `added 2026-12-20` |
+| [SirBoard](https://github.com/vul-os/sirboard) | Collection of 107 open-source PCB designs including SMD adapters, ATtiny/ESP32 dev boards and I2C sensor boards. | `pcb` `open hardware` `open-source` `added 2026-12-20` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1401,4 +1408,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-19.</sub>
+<sub>Last generated 2026-12-20.</sub>
